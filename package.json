@@ -1,0 +1,23 @@
+{
+  "name": "sendkit-node-example",
+  "version": "1.0.0",
+  "description": "Examples for sending emails with SendKit using the SDK and SMTP",
+  "scripts": {
+    "send:sdk": "node send-with-sdk.mjs",
+    "send:smtp": "node send-with-smtp.mjs"
+  },
+  "keywords": [
+    "sendkit",
+    "email",
+    "smtp",
+    "node"
+  ],
+  "author": "SendKit",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@sendkitdev/sdk": "^1.0.5",
+    "dotenv": "^17.3.1",
+    "nodemailer": "^8.0.2"
+  }
+}
